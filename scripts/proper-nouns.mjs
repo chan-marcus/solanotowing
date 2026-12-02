@@ -21,7 +21,7 @@ export const NAMES = [
   'Amtrak Depot', 'Sacramento River', 'Napa River', 'Sears Point',
   'American Canyon', 'Google Maps', 'Class A', 'Class C',
   'Jameson Canyon', 'Montezuma Hills', 'Birds Landing', 'Grizzly Island',
-  'Solano Town Center', 'Premium Outlets', 'California Highway Patrol'
+  'Solano Town Center', 'Premium Outlets', 'California Highway Patrol', 'San Francisco', 'San Jose'
 ];
 
 const STREET = '(?:Road|Lane|Avenue|Boulevard|Street|Parkway|Way|Drive|Freeway|Bypass|Causeway)';

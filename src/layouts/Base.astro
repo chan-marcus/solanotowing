@@ -73,12 +73,8 @@ const schema = {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#0f1722" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@500;600&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin />
     <script type="application/ld+json" set:html={JSON.stringify(siteSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   </head>
@@ -297,6 +293,15 @@ const schema = {
 </html>
 
 <style is:global>
+  /* Fonts are served from this site (public/fonts), so text and the hero don't wait
+     on Google. */
+  @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 500 800; font-display: swap; src: url('/fonts/archivo.woff2') format('woff2'); }
+  @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 500 600; font-display: swap; src: url('/fonts/fraunces.woff2') format('woff2'); }
+  @font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/plex-mono-500.woff2') format('woff2'); }
+  @font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/plex-mono-600.woff2') format('woff2'); }
+  /* Same width as the real fonts, so nothing moves when they arrive. */
+  @font-face { font-family: 'Archivo Fallback'; src: local('Arial'); font-weight: 500 800; size-adjust: 100.26%; ascent-override: 87.77%; descent-override: 20.94%; line-gap-override: 0%; }
+  @font-face { font-family: 'Fraunces Fallback'; src: local('Georgia'); font-weight: 500 600; size-adjust: 105.99%; ascent-override: 92.5%; descent-override: 24.5%; line-gap-override: 0%; }
   :root {
     /* Deep petrol-navy base, warm ivory light sections, refined brass accent */
     --ink: #0f1722;
@@ -312,8 +317,8 @@ const schema = {
     --slate-deep: #64748b;
     --ink-line: rgba(255, 255, 255, 0.09);
     --ink-line-2: rgba(255, 255, 255, 0.16);
-    --display: 'Fraunces', Georgia, serif;
-    --sans: 'Archivo', system-ui, sans-serif;
+    --display: 'Fraunces', 'Fraunces Fallback', Georgia, serif;
+    --sans: 'Archivo', 'Archivo Fallback', system-ui, sans-serif;
     --mono: 'IBM Plex Mono', ui-monospace, monospace;
     --r: 16px;
     --r-sm: 10px;

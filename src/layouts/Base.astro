@@ -6,8 +6,9 @@ interface Props {
   title: string;
   description: string;
   path?: string;
+  noindex?: boolean; // for the 404 page: keep it out of search, no canonical
 }
-const { title, description, path = '/' } = Astro.props;
+const { title, description, path = '/', noindex = false } = Astro.props;
 const canonical = new URL(path, SITE.url).href;
 
 // The site-name label Google prints above the result. It reads this (plus
@@ -57,7 +58,7 @@ const schema = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <meta property="og:site_name" content={SITE.brand} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />

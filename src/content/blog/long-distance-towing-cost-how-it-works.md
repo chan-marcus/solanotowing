@@ -2,6 +2,7 @@
 title: "Long-Distance Towing: Cost and How It Works"
 description: "Broke down in Solano County, far from your own mechanic? How a long-distance tow is priced, what your roadside plan actually covers, and how to plan the trip home."
 date: 2026-12-02
+category: "Tow Costs and Types"
 ---
 
 Fairfield sits right in the middle of the I-80 corridor, halfway between the Bay Area and

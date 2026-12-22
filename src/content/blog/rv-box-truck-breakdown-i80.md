@@ -2,6 +2,7 @@
 title: "RV or Box Truck Broke Down on I-80?"
 description: "A motorhome, travel trailer or box truck down on I-80 or I-680 needs a different truck than a car. What to tell dispatch, what to do while you wait, and why size matters."
 date: 2026-12-02
+category: "EVs, Motorcycles and RVs"
 ---
 
 I-80 through Solano County is one of the busiest freight and travel corridors in Northern

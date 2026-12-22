@@ -2,6 +2,7 @@
 title: "Can You Just Leave a Towed Car?"
 description: "You can leave a towed car at the yard in California, but the bill can follow you. How lien sales work, what you could still owe, and cheaper ways out."
 date: 2026-12-21
+category: "Towed and Impounded"
 ---
 
 Sometimes the math looks bad. The car was barely running, the tow and storage already add up to

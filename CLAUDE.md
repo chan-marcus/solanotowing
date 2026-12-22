@@ -22,6 +22,9 @@ Static Astro site. Content lives in `src/content/blog/` (posts), `src/data/`
 - Description at most 155 characters.
 - Every post gets an SVG diagram in `public/img/`, embedded with descriptive
   alt text, in the same style as the existing diagrams.
+- Every post needs a `category` from `src/data/blog.ts` and a thumbnail:
+  add a scene to `scripts/blog-thumbs.py` and run it. The newest post is featured at
+  the top of the blog page. "Most Read" is a hand-kept list in `src/data/blog.ts`.
 
 ## Line breaks
 

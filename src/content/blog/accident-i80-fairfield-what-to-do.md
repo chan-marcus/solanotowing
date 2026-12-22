@@ -2,6 +2,7 @@
 title: "Accident on I-80 in Fairfield? Do This"
 description: "The minutes after a collision on I-80 or Highway 12 in Solano County: where to stop, who to call, your towing rights, and the DMV report drivers forget."
 date: 2026-07-12
+category: "Breakdowns and Crashes"
 ---
 
 Accidents on the I-80 corridor through Fairfield cluster in predictable places: the merge chaos at the Cordelia Junction, the slowdowns near Travis Boulevard and Air Base Parkway, and the grade toward Vacaville. If you've just been in one, here's the order of operations, written for this stretch of road specifically.

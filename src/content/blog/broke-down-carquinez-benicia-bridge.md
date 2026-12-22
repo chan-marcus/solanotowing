@@ -1,7 +1,8 @@
 ---
 title: "Broke Down on the Bridge: What to Do"
-description: "Stalled on the Carquinez, Benicia-Martinez or Rio Vista bridge? Why you stay in the car, who to call first, and how a tow actually works on a span."
+description: "Stalled on the Carquinez, Benicia-Martinez or Rio Vista bridge? Why you stay in the car, who to call and how a tow works there."
 date: 2026-10-15
+category: "Breakdowns and Crashes"
 ---
 
 Three bridges carry traffic in and out of Solano County, and each of them is a bad place

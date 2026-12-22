@@ -2,6 +2,7 @@
 title: "Car Overheating on I-80? What to Do Next"
 description: "Temperature gauge climbing on the Vaca grade or I-80 in Solano County heat? What to do in the first minute, what not to do, and when it needs a tow."
 date: 2026-09-10
+category: "Breakdowns and Crashes"
 ---
 
 Solano County summers find every weak cooling system on the road. A run of 100-degree

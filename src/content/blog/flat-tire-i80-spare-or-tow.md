@@ -2,6 +2,7 @@
 title: "Flat Tire on I-80: Change It or Call?"
 description: "A flat on the I-80 shoulder in Solano County. When changing it yourself is the wrong call, what a donut spare can really do, and when it has to be a tow."
 date: 2026-10-09
+category: "Roadside Help"
 ---
 
 A flat tire is the one roadside problem most drivers assume they can handle. In a driveway,

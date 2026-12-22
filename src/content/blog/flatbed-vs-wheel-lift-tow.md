@@ -2,6 +2,7 @@
 title: "Flatbed or Wheel-Lift Tow: Which Does Your Car Need?"
 description: "The two common kinds of tow, what each one does to your car, and why AWD cars, EVs and anything low or damaged should ride on a flatbed."
 date: 2026-12-02
+category: "Tow Costs and Types"
 ---
 
 When you call for a tow, one of two kinds of truck usually shows up. A **wheel-lift** truck

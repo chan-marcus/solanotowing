@@ -2,6 +2,7 @@
 title: "Towed by the CHP? How to Get It Back"
 description: "Getting your vehicle out of impound in Fairfield and Solano County: who to call first, the paperwork you need, and how to stop daily storage fees fast."
 date: 2026-07-14
+category: "Towed and Impounded"
 ---
 
 Few things ruin a week like walking out to where your car was and finding pavement. If your vehicle was towed in Fairfield, Suisun City, or Vacaville, the path to getting it back depends on who ordered the tow, and knowing that first will save you hours of phone calls.

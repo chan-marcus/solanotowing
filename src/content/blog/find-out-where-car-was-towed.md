@@ -2,6 +2,7 @@
 title: "How to Find Out Where Your Car Was Towed"
 description: "Car gone in Fairfield, Vacaville or Vallejo? Who to call first, how to tell a tow from a theft, and what time tow yards close so you don't waste a trip."
 date: 2026-12-21
+category: "Towed and Impounded"
 ---
 
 You walk out and the space is empty. Before you call it stolen, know that most missing cars in a

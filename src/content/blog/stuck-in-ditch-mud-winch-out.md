@@ -2,6 +2,7 @@
 title: "Stuck in a Ditch After Rain? What to Do"
 description: "Slid into mud or a ditch on Suisun Valley Road or Highway 12? What to do before you touch the gas, what makes it worse, and how a winch-out works."
 date: 2026-09-18
+category: "Roadside Help"
 ---
 
 The first real rain of the season turns Solano County's road shoulders to soup. The

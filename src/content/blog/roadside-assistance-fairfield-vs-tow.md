@@ -2,6 +2,7 @@
 title: "Roadside Assistance in Fairfield: Fix or Tow?"
 description: "What roadside assistance fixes on the spot in Fairfield (flat tires, jump starts, fuel, lockouts) and when you need a tow instead. Call (707) 356-7623."
 date: 2026-08-13
+category: "Roadside Help"
 ---
 
 Not every breakdown needs a tow truck. A good share of the calls we run in

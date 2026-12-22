@@ -2,6 +2,7 @@
 title: "Ran Out of Gas on I-80? What to Do"
 description: "Out of gas on I-80 or I-680 in Solano County? How to stop safely, how to ask 511 for free weekday help, and what to do on nights and weekends."
 date: 2026-12-21
+category: "Roadside Help"
 ---
 
 It happens on the long stretches: past Dixon with the light on, or in stopped traffic near the

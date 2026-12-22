@@ -2,6 +2,7 @@
 title: "Locked Keys in the Car? What to Know"
 description: "Keys locked inside in a Fairfield parking lot? What to try first, when to call 911 instead, why a coat hanger is a bad idea, and what a lockout costs."
 date: 2026-10-02
+category: "Roadside Help"
 ---
 
 Nobody plans this one. You set the keys on the seat while you load groceries at the

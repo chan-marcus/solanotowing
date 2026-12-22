@@ -2,6 +2,7 @@
 title: "Car Towed From a Parking Lot? Your Rights"
 description: "Towed from an apartment lot or business in California: how to find your car, what the storage yard must provide, and how to stop daily fees adding up."
 date: 2026-09-01
+category: "Towed and Impounded"
 ---
 
 Coming back to an empty parking space is a specific kind of awful. A tow from

@@ -2,6 +2,7 @@
 title: "What a Tow Costs in Solano County"
 description: "What towing really runs in Fairfield, Suisun City and Vacaville: hook fees, per-mile rates, how to avoid a scam, and why a 'free tow' rarely is free."
 date: 2026-07-01
+category: "Tow Costs and Types"
 ---
 
 Towing prices in Solano County confuse people because two numbers get mixed together: the **hook fee** (the flat cost of the truck coming out and loading your car) and the **mileage rate** (per mile from pickup to drop-off). Every honest quote is those two combined into one firm number before the truck rolls.

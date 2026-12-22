@@ -2,6 +2,7 @@
 title: "Tule Fog on I-80: How to Drive It Safely"
 description: "Why tule fog shuts down I-80 through Solano County every winter, how little reaction time you actually get, and what to do if you're caught in it."
 date: 2026-08-25
+category: "Breakdowns and Crashes"
 ---
 
 Drivers who move here from almost anywhere else get caught by tule fog exactly

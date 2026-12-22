@@ -2,6 +2,7 @@
 title: "Highway 12 Breakdown: Where to Pull Off"
 description: "Highway 12 has long stretches with no shoulder and no services. Where you can actually get off between Suisun City and Rio Vista, and how to be found."
 date: 2026-10-20
+category: "Breakdowns and Crashes"
 ---
 
 Highway 12 is the road our drivers talk about most. It runs the width of the county in two

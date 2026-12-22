@@ -2,6 +2,7 @@
 title: "Car Won't Start in Fairfield? How to Tell Why"
 description: "Tell a dead battery from a bad starter or alternator by the sound your car makes, and when a jump start won't fix it. Fairfield, Suisun City & Vacaville."
 date: 2026-08-12
+category: "Roadside Help"
 ---
 
 A car that won't start is the single most common call we get in Fairfield, and a

@@ -2,6 +2,7 @@
 title: "Broke Down at the Cordelia Junction?"
 description: "A local's guide to a breakdown at the I-80, I-680 and Highway 12 interchange: where to stop, what to tell dispatch, and how long help really takes."
 date: 2026-07-08
+category: "Breakdowns and Crashes"
 ---
 
 The Cordelia Junction, where I-80, I-680, and Highway 12 come together on the west edge of Fairfield, strands more drivers than any other stretch of road in Solano County. Merging traffic from three directions, sudden slowdowns near the truck scales, and strong wind off the Suisun Marsh all pile up in one interchange. If your car just died there, here's the local playbook.

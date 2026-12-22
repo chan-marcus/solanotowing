@@ -2,6 +2,7 @@
 title: "Motorcycle Towing: How a Bike Rides"
 description: "How a motorcycle should be loaded and strapped on a flatbed, what to check before it leaves, and what bike towing costs in Fairfield and Solano County."
 date: 2026-08-27
+category: "EVs, Motorcycles and RVs"
 ---
 
 A motorcycle is the vehicle most often damaged in transit, and almost never by

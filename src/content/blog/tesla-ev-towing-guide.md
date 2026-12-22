@@ -2,6 +2,7 @@
 title: "Can You Tow a Tesla or EV? What to Know"
 description: "Why electric vehicles like Teslas must ride on a flatbed, how to put an EV in transport mode, and what to do when your EV dies in Fairfield or Vacaville."
 date: 2026-09-14
+category: "EVs, Motorcycles and RVs"
 ---
 
 Electric vehicles break down less often than gas cars, but when they need a tow, the
